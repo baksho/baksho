@@ -64,7 +64,7 @@
   <a href="https://leetcode.com/u/suvinava/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
-  <a href="https://datascience-pro-9.preview.emergentagent.com/" target="_blank">
+  <a href="https://baksho.github.io/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
