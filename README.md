@@ -95,5 +95,5 @@
 -->
 
 <p align="center">
-  <sub><em>Last manually updated:</em> <code>15-08-2026</code></sub>
+  <sub><em>Last manually updated:</em> <code>17-12-2026</code></sub>
 </p>
